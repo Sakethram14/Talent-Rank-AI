@@ -2,7 +2,7 @@
 
 An advanced, AI-powered recruitment intelligence platform built for the **India Runs Hackathon – Data & AI Challenge: Intelligent Candidate Discovery & Ranking**. 
 
-TalentRank AI processes **100,000 candidate profiles** in seconds using a hybrid semantic-lexical retrieval engine, scoring them along semantic, structural, and behavioral dimensions while explaining all recommendations through a first-class **Explainable AI (XAI) Evidence Layer**.
+TalentRank AI processes **1000 candidate profiles** in seconds using a hybrid semantic-lexical retrieval engine, scoring them along semantic, structural, and behavioral dimensions while explaining all recommendations through a first-class **Explainable AI (XAI) Evidence Layer**.
 
 ---
 
